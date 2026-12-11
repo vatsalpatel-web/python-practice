@@ -1,4 +1,4 @@
-# python-practice
+# Python Practice
 My Python programs while learning for a cyber security career.
 
 ## Programs
@@ -6,7 +6,7 @@ My Python programs while learning for a cyber security career.
 - sum.py: Sum of two numbers
 - rectangle.py: Area and perimeter of a rectangle
 - simple_interest.py: Simple interest
-- even_odd.py: Even or odd number
-- largest_of_three.py: Largest of three numbers
-- grade.py: Grade from marks
-- leap_year.py: Leap year checker
+- Even_Odd.py: Even or odd number
+- Largest_of_Three.py: Largest of three numbers
+- Grade.py: Grade from marks
+- Leap_Year_Checker.py: Leap year checker
