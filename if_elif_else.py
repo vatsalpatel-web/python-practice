@@ -1,14 +1,10 @@
-light = "yellow"
+year = int(input("Enter Year : "))
 
-if(light == "red"):
-    print ("Stop")
-elif(light == "green"):
-    print("Go")
+if year % 400 == 0:
+    print(year, "Is Leap Year")
+elif year % 100 == 0:
+    print(year, "Is Not Leap Year")
+elif year % 4 == 0:
+    print(year, "Is Leap Year")
 else:
-    print("Go after light is green")
-
-# number = 9
-# if(number > 2):
-#     print("greater then 2")
-# elif(number > 5):
-#     print("greater then 5")    
+    print(year, "Is Not Leap Year") 
