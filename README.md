@@ -2,10 +2,10 @@
 My Python programs while learning for a cyber security career.
 
 ## Programs
-- hello.py: Print name
-- sum.py: Sum of two numbers
-- rectangle.py: Area and perimeter of a rectangle
-- simple_interest.py: Simple interest
+- Hello_Name.py: Print name
+- Sum_of_Two_Numbers.py: Sum of two numbers
+- Rectangle_Area_Perimeter.py: Area and perimeter of a rectangle
+- Simple_Interest.py: Simple interest
 - Even_Odd.py: Even or odd number
 - Largest_of_Three.py: Largest of three numbers
 - Grade.py: Grade from marks
