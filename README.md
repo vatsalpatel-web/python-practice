@@ -1,12 +1,16 @@
 # Python Practice
+
 My Python programs while learning for a cyber security career.
 
 ## Programs
-- Hello_Name.py: Print name
-- Sum_of_Two_Numbers.py: Sum of two numbers
-- Rectangle_Area_Perimeter.py: Area and perimeter of a rectangle
-- Simple_Interest.py: Simple interest
-- Even_Odd.py: Even or odd number
-- Largest_of_Three.py: Largest of three numbers
-- Grade.py: Grade from marks
-- Leap_Year_Checker.py: Leap year checker
+
+| # | File | What it does |
+|---|------|--------------|
+| 1 | [Hello.py](Hello.py) | Prints a name |
+| 2 | [Sum.py](Sum.py) | Sum of two numbers |
+| 3 | [Rectangle.py](Rectangle.py) | Area and perimeter of a rectangle |
+| 4 | [Simple_interest.py](Simple_interest.py) | Simple interest calculator |
+| 5 | [Even_Odd.py](Even_Odd.py) | Checks if a number is even or odd |
+| 6 | [Largest_of_Three.py](Largest_of_Three.py) | Finds the largest of three numbers |
+| 7 | [Grade.py](Grade.py) | Grade from marks |
+| 8 | [Leap_Year_Checker.py](Leap_Year_Checker.py) | Checks if a year is a leap year |
