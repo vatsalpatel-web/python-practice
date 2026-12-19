@@ -14,3 +14,4 @@ My Python programs while learning for a cyber security career.
 | 6 | [Largest_of_Three.py](Largest_of_Three.py) | Finds the largest of three numbers |
 | 7 | [Grade.py](Grade.py) | Grade from marks |
 | 8 | [Leap_Year_Checker.py](Leap_Year_Checker.py) | Checks if a year is a leap year |
+| 9 | [Simple_Calculator.py](Simple_Calculator.py) | Calculator for + - * / with divide-by-zero check |
