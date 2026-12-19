@@ -9,7 +9,7 @@ My Python programs while learning for a cyber security career.
 | 1 | [Hello.py](Hello.py) | Prints a name |
 | 2 | [Sum.py](Sum.py) | Sum of two numbers |
 | 3 | [Rectangle.py](Rectangle.py) | Area and perimeter of a rectangle |
-| 4 | [Simple_interest.py](Simple_interest.py) | Simple interest calculator |
+| 4 | [Simple_interest.py](Simple_Interest.py) | Simple interest calculator |
 | 5 | [Even_Odd.py](Even_Odd.py) | Checks if a number is even or odd |
 | 6 | [Largest_of_Three.py](Largest_of_Three.py) | Finds the largest of three numbers |
 | 7 | [Grade.py](Grade.py) | Grade from marks |
