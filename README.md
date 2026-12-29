@@ -15,4 +15,5 @@ My Python programs while learning for a cyber security career.
 | 7 | [Grade.py](Grade.py) | Grade from marks |
 | 8 | [Leap_Year_Checker.py](Leap_Year_Checker.py) | Checks if a year is a leap year |
 | 9 | [Simple_Calculator.py](Simple_Calculator.py) | Calculator for + - * / with divide-by-zero check |
+| 10 | [Multiplication_Table.py](Multiplication_Table.py) | Multiplication table of a number |
 | 11 | [Factorial.py](Factorial.py) | Factorial of a number with negative-number check |
